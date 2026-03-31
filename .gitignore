@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Generated data files (can be re-created by running the pipeline)
+data/auth_logs.csv
+data/parsed_logs.csv
+
+# Trained ML model binaries (can be re-created by running ml_models.py)
+models/*.pkl
+models/metrics.json
+
+# Generated plots (can be re-created by running analysis_plots.py)
+plots/*.png
+
+# Streamlit cache
+.streamlit/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
