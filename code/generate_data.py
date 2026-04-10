@@ -1,5 +1,6 @@
 import pandas as pd
 import random
+import os
 
 random.seed(42)
 
@@ -72,5 +73,6 @@ for i in range(10):
 
 random.shuffle(records)
 df = pd.DataFrame(records)
+os.makedirs("../data", exist_ok=True)
 df.to_csv("../data/auth_logs.csv", index=False)
 print(f"Generated {len(df)} records -> ../data/auth_logs.csv")

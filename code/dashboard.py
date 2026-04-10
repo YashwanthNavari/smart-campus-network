@@ -107,6 +107,20 @@ DATA_PATH   = os.path.join(BASE, "../data/parsed_logs.csv")
 MODELS_PATH = os.path.join(BASE, "../models")
 PLOTS_PATH  = os.path.join(BASE, "../plots")
 
+# ── Auto-Bootstrap Data and Models for Cloud Deployment ──────────────────────
+def bootstrap_pipeline():
+    # If the required data or ML models are missing, run the generation scripts.
+    if not os.path.exists(DATA_PATH) or not os.path.exists(os.path.join(MODELS_PATH, "dt_model.pkl")):
+        print("Bootstrapping pipeline for first run...")
+        import subprocess
+        import sys
+        # Run scripts sequentially
+        for script in ["generate_data.py", "parser_and_rules.py", "ml_models.py"]:
+            print(f"Running {script}...")
+            subprocess.run([sys.executable, script], cwd=BASE)
+
+bootstrap_pipeline()
+
 # ── Known MACs / Pools (mirrors generate_data.py) ────────────────────────────
 mac_pool = [f"AA:BB:CC:DD:EE:{str(i).zfill(2)}" for i in range(1, 51)]
 unknown_macs = [f"FF:FF:FF:FF:FF:{str(i).zfill(2)}" for i in range(1, 21)]
