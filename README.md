@@ -4,7 +4,12 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4520-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 🚀 **[VIEW THE LIVE AI DASHBOARD PORTAL](https://smart-campus-network-k9feappqfunnympjco6gpfs.streamlit.app/)** 🚀
+<br>
+<h3>👇 <b>TEST THE LIVE PROJECT HERE</b> 👇</h3>
+
+[![Live Dashboard](https://img.shields.io/badge/🔴_CLICK_HERE_TO_VIEW_LIVE_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=111111)](https://smart-campus-network-k9feappqfunnympjco6gpfs.streamlit.app/)
+
+<br>
 
 > **Course**: Computer Networks (24TU04MJM2) — Woxsen University  
 > **Version**: 2.0 | **Date**: February 2026  
