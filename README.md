@@ -1,5 +1,7 @@
 # 🔐 Smart Campus Network — Automatic Access Control & Intrusion Detection
 
+🚀 **Live Deployment**: [**View the Live Dashboard!**](https://smart-campus-network-k9feappqfunnympjco6gpfs.streamlit.app/)
+
 > **Course**: Computer Networks (24TU04MJM2) — Woxsen University  
 > **Version**: 2.0 | **Date**: February 2026  
 > **Team/Author**: Woxsen University CN PBL 2026
