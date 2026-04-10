@@ -1,12 +1,25 @@
-# 🔐 Smart Campus Network — Automatic Access Control & Intrusion Detection
+<div align="center">
 
-🚀 **Live Deployment**: [**View the Live Dashboard!**](https://smart-campus-network-k9feappqfunnympjco6gpfs.streamlit.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=1000&color=0078D7&center=true&vCenter=true&width=900&height=80&lines=Smart+Campus+Network;Automated+Access+Control;Intrusion+Detection+System;Zero+Trust+Architecture)](https://git.io/typing-svg)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4520-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+### 🚀 **[VIEW THE LIVE AI DASHBOARD PORTAL](https://smart-campus-network-k9feappqfunnympjco6gpfs.streamlit.app/)** 🚀
 
 > **Course**: Computer Networks (24TU04MJM2) — Woxsen University  
 > **Version**: 2.0 | **Date**: February 2026  
 > **Team/Author**: Woxsen University CN PBL 2026
 
----
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9900?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=security&logoColor=white)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4520-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+</div>
 
 ## 📖 Table of Contents
 
